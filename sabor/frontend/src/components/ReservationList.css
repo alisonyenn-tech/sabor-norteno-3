@@ -1,0 +1,64 @@
+.rl-list { display:flex; flex-direction:column; gap:18px; }
+
+.rl-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  padding: 26px 28px;
+  position: relative;
+  overflow: hidden;
+  transition: var(--t);
+}
+.rl-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+.rl-card-accent {
+  position: absolute; left:0; top:0; bottom:0;
+  width: 4px; border-radius: 2px 0 0 2px;
+  background: var(--border2);
+}
+.rl-card.confirmada .rl-card-accent { background: var(--success); }
+.rl-card.cancelada  .rl-card-accent { background: var(--error); }
+.rl-card.pendiente  .rl-card-accent { background: var(--warning); }
+.rl-card.cancelada  { opacity: 0.55; }
+
+.rl-card-top {
+  display: flex; align-items: flex-start;
+  justify-content: space-between; gap: 14px;
+  margin-bottom: 12px;
+}
+.rl-fecha {
+  font-family: var(--font-d); font-size: 1.05rem;
+  font-weight: 600; color: var(--cream);
+  text-transform: capitalize; margin-bottom: 5px; line-height: 1.3;
+}
+.rl-hora { font-size: 0.87rem; color: var(--muted); line-height: 1.5; }
+
+.rl-card-body {
+  display: flex; flex-wrap: wrap; gap: 12px;
+  font-size: 0.85rem; color: var(--cream2);
+  border-top: 1px solid var(--border);
+  padding-top: 12px; line-height: 1.5;
+}
+.rl-card-footer { margin-top: 14px; display: flex; justify-content: flex-end; }
+
+.rl-empty {
+  text-align: center; padding: 80px 20px; color: var(--muted);
+}
+.rl-empty-icon { font-size: 3.5rem; margin-bottom: 16px; }
+.rl-empty h3 {
+  font-family: var(--font-d); font-size: 1.3rem;
+  color: var(--cream2); margin-bottom: 8px;
+}
+.rl-empty p { font-size: 0.9rem; line-height: 1.6; }
+
+.rl-loading {
+  display: flex; flex-direction: column;
+  align-items: center; gap: 18px;
+  padding: 60px; color: var(--muted); font-size: 0.9rem;
+}
+.rl-spinner-big {
+  width: 36px; height: 36px;
+  border: 3px solid rgba(255,255,255,0.1);
+  border-top-color: var(--amber);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}

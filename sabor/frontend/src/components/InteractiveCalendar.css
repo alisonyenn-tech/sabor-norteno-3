@@ -1,0 +1,31 @@
+.ical { background:var(--surface); border:1px solid var(--border); border-radius:var(--r-md); padding:22px; }
+.ical-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:18px; }
+.ical-title  { font-family:var(--font-d); font-size:1.05rem; font-weight:600; color:var(--amber-lt); }
+.ical-nav {
+  background:none; border:1px solid var(--border); border-radius:var(--r-sm);
+  color:var(--cream2); cursor:pointer; font-size:1.3rem; line-height:1;
+  padding:4px 12px; transition:var(--t);
+}
+.ical-nav:hover { border-color:var(--amber); color:var(--amber); }
+.ical-grid { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; }
+.ical-day-names { margin-bottom:8px; }
+.ical-day-name  { font-size:0.68rem; font-weight:700; letter-spacing:0.6px; text-transform:uppercase; color:var(--muted); text-align:center; padding:4px 0; }
+.ical-cell {
+  aspect-ratio:1; border:1px solid transparent; border-radius:var(--r-sm);
+  cursor:pointer; font-family:var(--font-b); font-size:0.84rem; font-weight:500;
+  position:relative; transition:var(--t); display:flex; align-items:center; justify-content:center;
+  background:none; color:var(--cream);
+}
+.ical-cell.empty { cursor:default; }
+.ical-cell.past  { color:var(--border2); cursor:not-allowed; }
+.ical-cell.avail:hover { background:rgba(232,144,43,0.12); border-color:var(--amber-dk); color:var(--amber-lt); }
+.ical-cell.busy  { color:var(--muted); cursor:not-allowed; background:rgba(217,79,79,0.06); }
+.ical-cell.selected { background:linear-gradient(135deg,var(--amber),var(--amber-dk)) !important; border-color:var(--amber) !important; color:#1A0800 !important; font-weight:700; box-shadow:0 2px 12px rgba(232,144,43,0.35); }
+.ical-cell.today:not(.selected) { border-color:var(--amber-dk); color:var(--amber); font-weight:700; }
+.ical-busy-dot { position:absolute; bottom:3px; left:50%; transform:translateX(-50%); width:4px; height:4px; background:var(--error); border-radius:50%; }
+.ical-legend { display:flex; gap:16px; margin-top:14px; padding-top:12px; border-top:1px solid var(--border); flex-wrap:wrap; }
+.ical-leg    { display:flex; align-items:center; gap:6px; font-size:0.73rem; color:var(--muted); }
+.ical-dot    { width:10px; height:10px; border-radius:3px; flex-shrink:0; }
+.ical-dot.avail { background:rgba(232,144,43,0.35); border:1px solid var(--amber-dk); }
+.ical-dot.busy  { background:rgba(217,79,79,0.3); border:1px solid var(--error); }
+.ical-dot.sel   { background:var(--amber); }
